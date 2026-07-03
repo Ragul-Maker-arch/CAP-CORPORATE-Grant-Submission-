@@ -1,0 +1,6 @@
+{
+  "name": "CAP Corporate AI Submission Portal",
+  "description": "Submission and tracking portal for corporate AI initiatives, featuring registration, request forms, and a status tracking dashboard with admin review history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
